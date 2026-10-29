@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build~=0.12"]
+requires = ["uv_build~=0.13"]
 build-backend = "uv_build"
 
 [project]
@@ -22,7 +22,7 @@ keywords = [
     "robustperiod",
     "sazed",
     "signal-processing",
-    "time-series-analysis"
+    "time-series-analysis",
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -44,15 +44,15 @@ Repository = "https://github.com/iskandergaba/pyriodicity"
 
 [dependency-groups]
 dev = [
-    "ty~=0.0.80",
+    "ty~=0.0.100",
     "ruff~=0.17.0",
-    "pandas~=3.0.6",
-    "pytest~=9.1.0",
+    "pandas~=3.1.0",
+    "pytest~=9.2.0",
     "pytest-cov~=7.1.0",
 ]
 docs = [
     "numpydoc~=1.11.0",
-    "pydata-sphinx-theme~=0.23.0",
+    "pydata-sphinx-theme~=0.24.0",
     "sphinx-autobuild~=2025.08.0",
 ]
 
