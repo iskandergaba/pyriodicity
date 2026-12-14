@@ -56,7 +56,7 @@ numpy==2.5.5
 numpydoc==1.11.0
 packaging==26.4
     # via sphinx
-pydata-sphinx-theme==0.24.0
+pydata-sphinx-theme==0.25.0
 pygments==2.21.0
     # via
     #   accessible-pygments

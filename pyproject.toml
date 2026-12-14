@@ -52,7 +52,7 @@ dev = [
 ]
 docs = [
     "numpydoc~=1.11.0",
-    "pydata-sphinx-theme~=0.24.0",
+    "pydata-sphinx-theme~=0.25.0",
     "sphinx-autobuild~=2025.08.0",
 ]
 
