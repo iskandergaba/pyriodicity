@@ -4,7 +4,7 @@ accessible-pygments==0.0.5
     # via pydata-sphinx-theme
 alabaster==1.0.0
     # via sphinx
-anyio==4.16.0
+anyio==4.17.0
     # via
     #   starlette
     #   watchfiles
@@ -40,7 +40,7 @@ idna==3.22
     # via
     #   anyio
     #   requests
-imagesize==2.0.2
+imagesize==2.0.3
     # via sphinx
 jinja2==3.1.6
     # via
